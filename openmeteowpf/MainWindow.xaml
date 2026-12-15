@@ -21,8 +21,8 @@
             </StackPanel>
         </GroupBox>
         <GroupBox Header="Vízhozam (m³/s)" Grid.Column="1" Margin="5" VerticalAlignment="Top" Height="380">
-    <ListBox x:Name="vizlista" FontSize="16" Margin="5"/>
-</GroupBox>
+            <ListBox x:Name="vizlista" FontSize="16" Margin="5"/>
+        </GroupBox>
 
 
     </Grid>
