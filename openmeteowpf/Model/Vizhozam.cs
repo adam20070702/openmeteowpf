@@ -11,6 +11,6 @@ namespace openmeteowpf.Model
     public class VizhozamNapi
     {
         public List<string> time { get; set; }
-        public List<double> river_discharge { get; set; }
+        public List<double?> river_discharge { get; set; }
     }
 }

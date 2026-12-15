@@ -20,7 +20,7 @@
                 <Label x:Name="hold" HorizontalAlignment="Center" FontSize="36" Content="🌑"/>
             </StackPanel>
         </GroupBox>
-        <GroupBox Header="Vízhozam (m³/s)" Grid.Column="1" Margin="5" VerticalAlignment="Top" Height="380">
+        <GroupBox Header="Pece-patak vízhozama (m³/s)" Grid.Column="1" Margin="5" VerticalAlignment="Top" Height="380">
             <ListBox x:Name="vizlista" FontSize="16" Margin="5"/>
         </GroupBox>
 

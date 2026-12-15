@@ -11,7 +11,7 @@ namespace openmeteowpf
     {
         Hetnapos hetnapos = null;
         string hetnaposurl = "https://api.open-meteo.com/v1/forecast?latitude=48.1033&longitude=20.7781&daily=precipitation_hours,moon_phase&hourly=temperature_2m,precipitation&timezone=auto";
-        string vizurl = "https://flood-api.open-meteo.com/v1/flood?latitude=48.1033&longitude=20.7781&daily=river_discharge&past_days=7";  
+        string vizurl = "https://flood-api.open-meteo.com/v1/flood?latitude=48.1033&longitude=20.7781&daily=river_discharge";
         public MainWindow()
         {
             InitializeComponent();
@@ -66,10 +66,27 @@ namespace openmeteowpf
         {
             GetHo();
         }
-        private static void LoadVizhozam()
+        private async Task LoadVizhozam()
         {
-            
-            
+
+            Vizhozam viz = await ArvizService.GetVizhozam(vizurl);
+            var sorok = new List<string>();
+            int db = Math.Min(14, viz.daily.time.Count);
+            for (int i = 0; i < db; i++)
+            {
+                double? ertek = viz.daily.river_discharge[i];
+                string szoveg;
+                if (ertek is null)
+                {
+                    szoveg = "nincs adat";
+                }
+                else
+                {
+                    szoveg = ertek.Value.ToString() + " m³/s";
+                }
+                sorok.Add(viz.daily.time[i] + ": " + szoveg);
+            }
+            vizlista.ItemsSource = sorok;
         }
     }
 }
