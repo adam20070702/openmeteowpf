@@ -18,5 +18,6 @@ namespace openmeteowpf.Model
     {
         public List<string> time { get; set; }
         public List<double> temperature_2m { get; set; }
+        public List<double> precipitation { get; set; }
     }
 }

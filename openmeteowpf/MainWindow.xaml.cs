@@ -10,7 +10,7 @@ namespace openmeteowpf
     public partial class MainWindow : Window
     {
         Hetnapos hetnapos = null;
-        string hetnaposurl = "https://api.open-meteo.com/v1/forecast?latitude=48.1033&longitude=20.7781&hourly=temperature_2m&timezone=auto";
+        string hetnaposurl = "https://api.open-meteo.com/v1/forecast?latitude=48.1033&longitude=20.7781&hourly=temperature_2m,rain&timezone=auto";
 
         public MainWindow()
         {
