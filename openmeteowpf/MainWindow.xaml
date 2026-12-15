@@ -17,8 +17,11 @@
                 <ComboBox SelectionChanged="oraChanged" x:Name="ora" Width="120" Height="25" Margin="10"/>
                 <Label x:Name="fok" HorizontalAlignment="Center" FontSize="36" Content="°C"/>
                 <Label x:Name="csap" HorizontalAlignment="Center" FontSize="36" Content="0 mm"/>
-                <Label x:Name="hold" HorizontalAlignment="Center" FontSize="36" Content="🌑"/>
             </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Holdfázis" Grid.Column="1" Height="400"  VerticalAlignment="Top">
+                <Label x:Name="hold" HorizontalAlignment="Center" FontSize="200" Content="🌑"/>
+            
         </GroupBox>
 
 
