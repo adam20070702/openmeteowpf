@@ -49,8 +49,12 @@ namespace openmeteowpf
                 int index = ora.SelectedIndex + (nap.SelectedIndex * 24);
                 fok.Content = hetnapos.hourly.temperature_2m[index] + " °C";
                 csap.Content = hetnapos.hourly.precipitation[index] + " mm";
+                string[] holdak = { "🌑", "🌒", "🌓", "🌔", "🌕", "🌖", "🌗", "🌘" };
+                double holdfazis = hetnapos.daily.moon_phase[nap.SelectedIndex];
+                hold.Content = holdak[(int)(holdfazis * 8) % 8];
             }
         }
+    
 
         private void napChanged(object sender, SelectionChangedEventArgs e)
         {
