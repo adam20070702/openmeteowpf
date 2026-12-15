@@ -13,8 +13,8 @@
         </Grid.ColumnDefinitions>
         <GroupBox Header="Hőmérséklet lekérése" Grid.Column="0" Height="300"  VerticalAlignment="Top">
             <StackPanel Orientation="Vertical" VerticalAlignment="Top" Margin="5">
-                <ComboBox x:Name="nap" Width="120" Height="25" Margin="10"/>
-                <ComboBox x:Name="ora" Width="120" Height="25" Margin="10"/>
+                <ComboBox SelectionChanged="napChanged" x:Name="nap" Width="120" Height="25" Margin="10"/>
+                <ComboBox SelectionChanged="oraChanged" x:Name="ora" Width="120" Height="25" Margin="10"/>
                 <Label x:Name="fok" HorizontalAlignment="Center" FontSize="36" Content="°C"/>
             </StackPanel>
         </GroupBox>
