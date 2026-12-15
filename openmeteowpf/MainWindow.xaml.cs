@@ -16,6 +16,7 @@ namespace openmeteowpf
         {
             InitializeComponent();
             LoadOpenMeteo();
+            LoadVizhozam();
         }
 
         private async void LoadOpenMeteo()
@@ -64,6 +65,11 @@ namespace openmeteowpf
         private void oraChanged(object sender, SelectionChangedEventArgs e)
         {
             GetHo();
+        }
+        private static void LoadVizhozam()
+        {
+            
+            
         }
     }
 }
