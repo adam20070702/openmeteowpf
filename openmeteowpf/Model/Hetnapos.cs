@@ -7,7 +7,7 @@ namespace openmeteowpf.Model
     public class Hetnapos
     {
         public Hourly hourly { get; set; }
-
+        public Daily daily { get; set; }
         public Hetnapos(Hourly hourly)
         {
             this.hourly = hourly;
@@ -19,5 +19,10 @@ namespace openmeteowpf.Model
         public List<string> time { get; set; }
         public List<double> temperature_2m { get; set; }
         public List<double> precipitation { get; set; }
+    }
+    public class Daily
+    {
+        public List<string> time { get; set; }
+        public List<double> moon_phase { get; set; }
     }
 }
