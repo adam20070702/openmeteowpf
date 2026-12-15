@@ -10,7 +10,7 @@ namespace openmeteowpf
     public partial class MainWindow : Window
     {
         Hetnapos hetnapos = null;
-        string hetnaposurl = "https://api.open-meteo.com/v1/forecast?latitude=48.1033&longitude=20.7781&hourly=temperature_2m,rain&timezone=auto";
+        string hetnaposurl = "https://api.open-meteo.com/v1/forecast?latitude=48.1033&longitude=20.7781&daily=precipitation_hours&hourly=temperature_2m,precipitation&timezone=auto";
 
         public MainWindow()
         {
@@ -48,6 +48,7 @@ namespace openmeteowpf
             {
                 int index = ora.SelectedIndex + (nap.SelectedIndex * 24);
                 fok.Content = hetnapos.hourly.temperature_2m[index] + " °C";
+                csap.Content = hetnapos.hourly.precipitation[index] + " mm";
             }
         }
 
