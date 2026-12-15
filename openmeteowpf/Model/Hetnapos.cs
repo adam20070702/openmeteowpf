@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace openmeteowpf
+namespace openmeteowpf.Model
 {
     public class Hetnapos
     {
